@@ -1,0 +1,207 @@
+LoanWise/
+│
+├── index.html
+├── about.html
+├── signup.html
+├── login.html
+├── admin_signup.html
+├── admin_login.html
+├── prediction.html
+├── bank_suggestion.html
+├── dashboard.html
+├── style.css
+├── script.js
+<header>
+    <h1>LoanWise</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Signup</a>
+    </nav>
+</header>
+<footer>
+    <p>&copy; 2025 LoanWise</p>
+</footer>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LoanWise - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>LoanWise</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Signup</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Predict Loan Default & Find the Best Bank</h2>
+    <p>LoanWise helps banks reduce risk and users find the best loan options.</p>
+    <div class="buttons">
+        <a href="login.html" class="btn">Login</a>
+        <a href="signup.html" class="btn">Signup</a>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2025 LoanWise</p>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About - LoanWise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>LoanWise</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Signup</a>
+    </nav>
+</header>
+
+<main>
+    <h2>About LoanWise</h2>
+    <p>
+        LoanWise is a web application that predicts loan default risk using machine learning.
+        It helps users find the best bank for their loan, while helping banks minimize risk.
+    </p>
+    <p>
+        Features include:
+        <ul>
+            <li>User login & signup</li>
+            <li>Admin dashboard</li>
+            <li>Loan default prediction</li>
+            <li>Bank recommendation system</li>
+            <li>Interactive "what-if" scenario tool</li>
+        </ul>
+    </p>
+</main>
+
+<footer>
+    <p>&copy; 2025 LoanWise</p>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Signup - LoanWise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>LoanWise</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Signup</a>
+    </nav>
+</header>
+
+<main>
+    <h2>User Signup</h2>
+    <form id="signupForm">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" required>
+
+        <label for="gender">Gender:</label>
+        <select id="gender">
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select>
+
+        <label for="income">Monthly Income:</label>
+        <input type="number" id="income" required>
+
+        <label for="credit">Credit History (1=Good, 0=Bad):</label>
+        <input type="number" id="credit" min="0" max="1" required>
+
+        <button type="submit" class="btn">Signup</button>
+    </form>
+</main>
+
+<footer>
+    <p>&copy; 2025 LoanWise</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
+<form id="loginForm">
+    <label for="email">Email:</label>
+    <input type="email" id="email" required>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" required>
+
+    <button type="submit" class="btn">Login</button>
+</form>
+
+<form id="predictionForm">
+    <label for="loan_amount">Loan Amount:</label>
+    <input type="number" id="loan_amount" required>
+
+    <label for="loan_term">Loan Term (months):</label>
+    <input type="number" id="loan_term" required>
+
+    <button type="submit" class="btn">Predict Default</button>
+</form>
+
+<div id="predictionResult"></div>
+
+<h2>Recommended Banks</h2>
+<table id="bankTable">
+    <tr>
+        <th>Bank Name</th>
+        <th>Approval Probability</th>
+        <th>Interest Rate</th>
+        <th>Notes</th>
+    </tr>
+    <!-- JS can fill this dynamically -->
+</table>
+
+<button onclick="goBack()" class="btn">Back</button>
+
+<script>
+function goBack(){
+    window.location.href="prediction.html";
+}
+</script>
+
+<h2>Admin Dashboard</h2>
+<table id="dashboardTable">
+    <tr>
+        <th>User</th>
+        <th>Prediction</th>
+        <th>Risk Score</th>
+        <th>Suggested Bank</th>
+    </tr>
+</table>
+
+
+function logout() {
+    alert("Logged out successfully!");
+    window.location.href = "index.html";
+}
+
